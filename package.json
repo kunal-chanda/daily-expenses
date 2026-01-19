@@ -1,0 +1,19 @@
+{
+  "name": "expense-tracker",
+  "version": "1.0.0",
+  "description": "Full-stack Daily Expense Tracker Application",
+  "scripts": {
+    "install:all": "cd backend && npm install && cd ../frontend && npm install",
+    "backend:dev": "cd backend && npm run dev",
+    "backend:start": "cd backend && npm start",
+    "backend:test": "cd backend && npm test",
+    "frontend:dev": "cd frontend && npm run dev",
+    "frontend:build": "cd frontend && npm run build",
+    "frontend:test": "cd frontend && npm test",
+    "setup": "npm run install:all && cd backend && npm run prisma:generate && npm run prisma:migrate"
+  },
+  "keywords": ["expense", "tracker", "react", "node", "express"],
+  "author": "",
+  "license": "ISC"
+}
+
